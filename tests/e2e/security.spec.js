@@ -138,13 +138,12 @@ test.describe( 'Hostile values in the templates', () => {
 		await asGuest( page, {}, async ( guest ) => {
 			await guest.goto( post.link );
 
+			// The count is what proves the sanitiser did not eat the whole
+			// template. The script's text is not asserted: since WordPress 7.2,
+			// kses drops it along with the tags.
 			await expect( guest.locator( '#pv-views' ) ).toContainText( '5 views' );
 			expect( await pwned( guest ) ).toBe( false );
 			await expect( guest.locator( '#pv-views script' ) ).toHaveCount( 0 );
-			// As text, not merely absent: a sanitiser that ate the whole
-			// template would pass the check above and leave the site with no
-			// view counts at all.
-			await expect( guest.locator( '#pv-views' ) ).toContainText( 'window.__pwned' );
 		} );
 	} );
 
