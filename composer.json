@@ -1,6 +1,6 @@
 {
 	"name": "lesterchan/wp-postviews",
-	"description": "Enables you to display how many times a post/page had been viewed.",
+	"description": "Enables you to display how many times a post/page has been viewed.",
 	"type": "wordpress-plugin",
 	"homepage": "https://wordpress.org/plugins/wp-postviews/",
 	"license": "GPL-2.0-or-later",

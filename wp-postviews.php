@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP-PostViews
  * Plugin URI: https://lesterchan.net/portfolio/programming/php/
- * Description: Enables you to display how many times a post/page had been viewed.
+ * Description: Enables you to display how many times a post/page has been viewed.
  * Version: 2.0.1
  * Requires at least: 6.8
  * Requires PHP: 8.2
