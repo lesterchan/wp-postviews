@@ -3,19 +3,11 @@
 	"core": null,
 	"plugins": [ "." ],
 	"phpVersion": "8.2",
+	"testsEnvironment": false,
 	"port": 8912,
-	"testsPort": 8913,
 	"config": {
 		"WP_DEBUG": true,
 		"WP_DEBUG_DISPLAY": true,
 		"SCRIPT_DEBUG": true
-	},
-	"env": {
-		"tests": {
-			"config": {
-				"WP_DEBUG": true,
-				"WP_CACHE": true
-			}
-		}
 	}
 }
